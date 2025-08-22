@@ -1,0 +1,7 @@
+FROM ubuntu:24.04
+
+RUN apt update
+RUN apt install -y libbrotli1 libbsd0 libcurl4t64 libexpat1 libfontconfig1 libfreetype6 libglib2.0-0t64 libgssapi-krb5-2 libice6 libjpeg62 libk5crypto3 libkeyutils1
+RUN apt install -y libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libnsl2 libpng16-16t64 libpsl5t64 librtmp1 libsasl2-2 libsm6 libssh-4 libx11-6 libx11-xcb1 libxau6
+RUN apt install -y libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-render0 libxcb-shape0 libxcb-shm0 libxcb-sync1 libxcb-util1
+RUN apt install -y libxcb-xfixes0 libxcb-xinerama0 libxcb-xkb1 libxcb1 libxdmcp6 libxext6 libxkbcommon-x11-0 libxkbcommon0 xfonts-100dpi xfonts-75dpi
